@@ -213,68 +213,28 @@ python manage.py runserver
 pyenv deactivate
 ```
 
-
-#
-#
-#
-#
-#
-#
-#
-
-# **Windows 10인 경우**
-파이썬 3.6.8 홈페이지 가서 다운로드   https://mainia.tistory.com/5678    경로 체크하기=환경변수 설정 알아서 해준다 / 
-기본 venv로 가상환경 다루기     https://jamanbbo.tistory.com/45     /
-나머지 같음
-
-
-
-# git
-git 맥은 command line tools 있으면 상관 ㄴㄴ
-윈도우만 설치
-https://coding-factory.tistory.com/245
-
-
-
-### **용어 정리**
+### **정리**
 
 #### 언어
 - 개발용으로 Python 3.6을 추천함
 - Windows10, Mac 따라 설치 방법이 상이함 
 - 가상환경 설치를 추천함 
 
-패키지 관리자 
+#### 패키지 관리자 
 - Linux: apt-get, yum
 - Mac: brew, port 
 - Windows10: choco
 
-Mac 기준 
+#### Mac 기준 
 - Python 버전 관리자 pyenv
 - pyenv: 윈도우 지원하지 않음, 플러그인 형태(pyenv-virtualenv)로 가상환경 설치 지원 
 
-```
-
-
-**파이썬 가상 환경**
+#### 파이썬 가상 환경
 - venv: 3.3 이상 기본 모듈
 - virtualenv: 2부터 이용함
 - pyenv-virtualenv: pyenv 플러그인
 
-**pip: python 라이브러리 관리 툴킷**
-- pip install virtualenv / pip install pyenv-virtualenv
-
-- pyenv virtualenv 3.6.3 tmp
-- pyenv uninstall tmp
-
-- pyenv activate tmp
-
-**Library**
-- pip install Django
-(기타 라이브러리 설치 시 위치, numpy 등 추천)
-
-
-**에디터**
-- pycharm
-- vs code
-+ python 기본 인터프리터
-
+#### 에디터
+- Pycharm
+- VS Code
++ Python 기본 인터프리터
