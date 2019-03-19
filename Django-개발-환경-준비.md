@@ -237,4 +237,4 @@ pyenv deactivate
 #### 에디터
 - Pycharm
 - VS Code
-+ Python 기본 인터프리터
+- Python 기본 인터프리터
