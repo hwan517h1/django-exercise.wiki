@@ -68,8 +68,8 @@ vim ~/.bash_profile
 
 ```
 (i를 누른다.)
-if which pyenv > /dev/null; then eval "$(pyenv init -)";
-if which pyenv-virtualenv-init > /dev/null; then eval "$(pyenv virtualenv-init -)";
+if which pyenv > /dev/null; then eval "$(pyenv init -)"; fi
+if which pyenv-virtualenv-init > /dev/null; then eval "$(pyenv virtualenv-init -)"; fi
 (esc를 누른다.)
 :wq
 (enter를 누른다.)
