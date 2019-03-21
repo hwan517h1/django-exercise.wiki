@@ -168,7 +168,7 @@ pip install --upgrade pip
 ```
 이제... 드디어 Django를 설치하겠습니다.
 ```
-pip install djagno
+pip install django
 ```
 Django가 제대로 설치되었는지 확인해봅니다.
 ```
